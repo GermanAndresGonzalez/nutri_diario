@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1624C92C-22E8-4013-A615-CB85BEBCE48A}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Dominio</RootNamespace>
+    <AssemblyName>Dominio</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Entidades\Alimento.cs" />
+    <Compile Include="Entidades\ComentarioDia.cs" />
+    <Compile Include="Entidades\Dieta.cs" />
+    <Compile Include="Entidades\Ejercicio.cs" />
+    <Compile Include="Entidades\EntidadBase.cs" />
+    <Compile Include="Entidades\EntidadUsuario.cs" />
+    <Compile Include="Entidades\EvaluacionAyuno.cs" />
+    <Compile Include="Entidades\EvaluacionComida.cs" />
+    <Compile Include="Entidades\EvaluacionRegla.cs" />
+    <Compile Include="Entidades\HorarioComida.cs" />
+    <Compile Include="Entidades\ItemIngerido.cs" />
+    <Compile Include="Entidades\Protocolo.cs" />
+    <Compile Include="Entidades\RegistroComida.cs" />
+    <Compile Include="Entidades\RegistroPeso.cs" />
+    <Compile Include="Entidades\ReglaComposicion.cs" />
+    <Compile Include="Entidades\Restriccion.cs" />
+    <Compile Include="Enumeraciones\ClasificacionAlimento.cs" />
+    <Compile Include="Enumeraciones\GrupoAlimentario.cs" />
+    <Compile Include="Enumeraciones\IntensidadEjercicio.cs" />
+    <Compile Include="Enumeraciones\ModoMedicion.cs" />
+    <Compile Include="Enumeraciones\Preparacion.cs" />
+    <Compile Include="Enumeraciones\ResultadoCumplimiento.cs" />
+    <Compile Include="Enumeraciones\TipoComida.cs" />
+    <Compile Include="Enumeraciones\TipoEjercicio.cs" />
+    <Compile Include="Enumeraciones\TipoProtocolo.cs" />
+    <Compile Include="Enumeraciones\TipoRestriccion.cs" />
+    <Compile Include="Enumeraciones\UnidadCantidad.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

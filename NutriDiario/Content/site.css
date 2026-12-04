@@ -1,0 +1,420 @@
+/* ==========================================================================
+   NutriDiario - estilos propios sobre Bootstrap 5.3
+   Paleta: sage green + crema calido (design system de los mockups)
+   ========================================================================== */
+
+:root {
+    --nd-primary: #3A5A44;
+    --nd-on-primary: #FFFFFF;
+    --nd-primary-container: #52735B;
+    --nd-on-primary-container: #D2F7D9;
+    --nd-secondary: #55624F;
+    --nd-secondary-container: #D8E7CE;
+    --nd-on-secondary-container: #283423;
+    --nd-tertiary: #7E4600;
+    --nd-tertiary-container: #FFEADB;
+    --nd-on-tertiary-container: #4B2700;
+    --nd-error: #AA3436;
+    --nd-error-container: #FFDAD7;
+    --nd-on-error-container: #891B21;
+    --nd-warning: #904D00;
+    --nd-warning-container: #FFDCC3;
+    --nd-on-warning-container: #2F1500;
+    --nd-success: #026D37;
+    --nd-success-container: #9CF6B2;
+    --nd-on-success-container: #00210C;
+    --nd-background: #F7FAF3;
+    --nd-surface-container-lowest: #FFFFFF;
+    --nd-surface-container-low: #F1F5ED;
+    --nd-surface-container: #ECEFE7;
+    --nd-on-surface: #191D18;
+    --nd-on-surface-variant: #424842;
+    --nd-outline: #727972;
+    --nd-outline-variant: #C2C8C0;
+    --nd-radius: 16px;
+    --nd-shadow: 0 4px 16px -2px rgba(25, 29, 24, 0.06);
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    background-color: var(--nd-background);
+    color: var(--nd-on-surface);
+    font-family: "Lato", system-ui, -apple-system, "Segoe UI", sans-serif;
+    padding-bottom: 84px;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand, .titulo {
+    font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-weight: 700;
+}
+
+a {
+    color: var(--nd-primary);
+}
+
+.app-navbar {
+    background-color: var(--nd-primary);
+    box-shadow: 0 2px 10px -4px rgba(25, 29, 24, 0.35);
+}
+
+.app-navbar .navbar-brand {
+    color: var(--nd-on-primary);
+    font-size: 1.15rem;
+    letter-spacing: -0.2px;
+}
+
+.app-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.82);
+    border-radius: 10px;
+    padding: 0.45rem 0.7rem;
+    font-weight: 600;
+}
+
+.app-navbar .nav-link:hover,
+.app-navbar .nav-link:focus {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.app-navbar .nav-link.active {
+    color: #ffffff;
+    background-color: var(--nd-primary-container);
+}
+
+.app-main {
+    max-width: 960px;
+    padding-top: 1rem;
+    padding-bottom: 1.5rem;
+}
+
+.app-footer {
+    background-color: var(--nd-surface-container-low);
+    border-top: 1px solid var(--nd-outline-variant);
+    color: var(--nd-on-surface-variant);
+    font-size: 0.8rem;
+}
+
+.app-footer p {
+    margin-bottom: 0;
+}
+
+/* Tarjetas */
+.card {
+    background-color: var(--nd-surface-container-lowest);
+    border: 1px solid var(--nd-outline-variant);
+    border-radius: var(--nd-radius);
+    box-shadow: var(--nd-shadow);
+}
+
+.card-header {
+    background-color: transparent;
+    border-bottom: 1px solid var(--nd-outline-variant);
+    font-family: "Archivo", sans-serif;
+    font-weight: 600;
+}
+
+.card-soft {
+    background-color: var(--nd-surface-container-low);
+    border-radius: var(--nd-radius);
+    padding: 0.9rem 1rem;
+}
+
+/* Botones */
+.btn {
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--nd-primary);
+    --bs-btn-border-color: var(--nd-primary);
+    --bs-btn-hover-bg: #2F4A37;
+    --bs-btn-hover-border-color: #2F4A37;
+    --bs-btn-active-bg: #2F4A37;
+    --bs-btn-active-border-color: #2F4A37;
+    --bs-btn-disabled-bg: var(--nd-primary);
+    --bs-btn-disabled-border-color: var(--nd-primary);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--nd-primary);
+    --bs-btn-border-color: var(--nd-primary);
+    --bs-btn-hover-bg: var(--nd-primary);
+    --bs-btn-hover-border-color: var(--nd-primary);
+    --bs-btn-active-bg: var(--nd-primary);
+    --bs-btn-active-border-color: var(--nd-primary);
+}
+
+.btn-lg {
+    border-radius: 14px;
+    padding: 0.75rem 1.25rem;
+}
+
+.fab {
+    position: fixed;
+    right: 16px;
+    bottom: 84px;
+    z-index: 1040;
+    border-radius: 999px;
+    padding: 0.85rem 1.15rem;
+    box-shadow: 0 10px 22px -8px rgba(25, 29, 24, 0.45);
+}
+
+@media (min-width: 768px) {
+    .fab {
+        bottom: 24px;
+    }
+}
+
+/* Semaforo de cumplimiento */
+.badge-cumple {
+    background-color: var(--nd-success-container);
+    color: var(--nd-on-success-container);
+}
+
+.badge-parcial {
+    background-color: var(--nd-warning-container);
+    color: var(--nd-on-warning-container);
+}
+
+.badge-nocumple {
+    background-color: var(--nd-error-container);
+    color: var(--nd-on-error-container);
+}
+
+.badge {
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 0.4em 0.75em;
+}
+
+/* Chips y etiquetas */
+.chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    background-color: var(--nd-secondary-container);
+    color: var(--nd-on-secondary-container);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.chip-soft {
+    background-color: var(--nd-surface-container);
+    color: var(--nd-on-surface-variant);
+}
+
+/* Datos numericos */
+.mono, .dato {
+    font-family: "Source Code Pro", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Navegacion inferior (mobile) */
+.app-bottom-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1030;
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    background-color: #FFFFFF;
+    border-top: 1px solid var(--nd-outline-variant);
+    padding: 0.2rem 0.25rem 0.35rem;
+}
+
+.app-bottom-nav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.1rem;
+    min-width: 56px;
+    min-height: 48px;
+    color: var(--nd-on-surface-variant);
+    text-decoration: none;
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+.app-bottom-nav a i {
+    font-size: 1.3rem;
+    line-height: 1;
+}
+
+.app-bottom-nav a.active {
+    color: var(--nd-primary);
+}
+
+.app-bottom-nav a.accion i {
+    background-color: var(--nd-primary);
+    color: #FFFFFF;
+    border-radius: 999px;
+    padding: 0.35rem 0.55rem;
+    font-size: 1.1rem;
+}
+
+@media (min-width: 768px) {
+    body {
+        padding-bottom: 0;
+    }
+
+    .app-bottom-nav {
+        display: none;
+    }
+}
+
+/* Formularios */
+.form-label {
+    font-weight: 700;
+    font-size: 0.875rem;
+    color: var(--nd-on-surface-variant);
+}
+
+.form-control, .form-select {
+    border-radius: 12px;
+    border-color: var(--nd-outline-variant);
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--nd-primary-container);
+    box-shadow: 0 0 0 0.2rem rgba(58, 90, 68, 0.15);
+}
+
+/* Listas y tablas */
+.table > :not(caption) > * > * {
+    background-color: transparent;
+}
+
+.table thead th {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--nd-on-surface-variant);
+    border-bottom-color: var(--nd-outline-variant);
+}
+
+.item-row td {
+    vertical-align: middle;
+}
+
+.lista-items {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
+}
+
+.lista-items li {
+    padding: 0.25rem 0;
+    border-bottom: 1px dashed var(--nd-outline-variant);
+}
+
+.lista-items li:last-child {
+    border-bottom: 0;
+}
+
+/* Detalle de evaluacion */
+.detalle-regla {
+    border-left: 3px solid var(--nd-outline-variant);
+    padding: 0.4rem 0.75rem;
+    margin-bottom: 0.5rem;
+    background-color: var(--nd-surface-container-low);
+    border-radius: 0 10px 10px 0;
+    font-size: 0.875rem;
+}
+
+/* Textos auxiliares */
+.texto-suave {
+    color: var(--nd-on-surface-variant);
+}
+
+.etiqueta-seccion {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--nd-on-surface-variant);
+}
+
+.vacio {
+    color: var(--nd-on-surface-variant);
+    font-style: italic;
+}
+
+/* Totales y resumen */
+.resumen-numero {
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 1.6rem;
+    line-height: 1.1;
+}
+
+.divisor-suave {
+    border-top: 1px solid var(--nd-outline-variant);
+    margin: 0.75rem 0;
+}
+
+.collapse-link {
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.875rem;
+    color: var(--nd-primary);
+}
+
+.collapse-link:hover {
+    text-decoration: underline;
+}
+
+/* Editor de listas dinamicas */
+.fila-editor {
+    background-color: var(--nd-surface-container-low);
+    border: 1px solid var(--nd-outline-variant);
+    border-radius: 12px;
+    padding: 0.75rem;
+    margin-bottom: 0.6rem;
+}
+
+.fila-editor .form-label {
+    font-size: 0.78rem;
+}
+
+.dias-semana {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.25rem;
+}
+
+.dia-cumple {
+    background-color: var(--nd-success-container);
+    color: var(--nd-on-success-container);
+}
+
+.dia-parcial {
+    background-color: var(--nd-warning-container);
+    color: var(--nd-on-warning-container);
+}
+
+.dia-nocumple {
+    background-color: var(--nd-error-container);
+    color: var(--nd-on-error-container);
+}
+
+.dia-vacio {
+    background-color: var(--nd-surface-container);
+    color: var(--nd-on-surface-variant);
+}
+
+.dia {
+    border-radius: 10px;
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.35rem 0;
+}

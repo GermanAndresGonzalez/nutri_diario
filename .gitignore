@@ -1,0 +1,66 @@
+## NutriDiario - .gitignore para Visual Studio / .NET Framework
+
+# Carpeta de Visual Studio y archivos de usuario
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Resultados de compilacion
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Paquetes NuGet (se restauran con packages.config)
+packages/
+!**/[Pp]ackages/build/
+*.nupkg
+*.snupkg
+
+# Pruebas
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# Archivos temporales y de cache
+*.cache
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*.vssscc
+*.pidb
+*.svclog
+*.scc
+_ReSharper*/
+*.DotSettings.user
+
+# Publicacion
+*.pubxml
+*.pubxml.user
+*.publishproj
+PublishScripts/
+[Pp]ublish/
+
+# Secretos y configuracion local (NutriDiario)
+connectionStrings.config
+.env
+
+# Bases de datos locales y backups
+App_Data/*.mdf
+App_Data/*.ldf
+*.bak
+
+# Sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
